@@ -1,0 +1,17 @@
+# R 4.6.1, CmdStan 2.40.0
+brms 2.23.0
+cmdstanr 0.9.0
+posterior 1.7.0
+loo 2.10.1
+glmnet 5.0
+dplyr 1.2.1
+tidyr 1.3.2
+readr 2.2.0
+readxl 1.5.0
+purrr 1.2.2
+stringr 1.6.0
+tibble 3.3.1
+tidyverse 2.0.0
+ggplot2 4.0.3
+patchwork 1.3.2
+scales 1.4.0

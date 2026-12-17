@@ -1,0 +1,11 @@
+preproc_config_local.m
+qc_config_local.R
+.DS_Store
+._*
+logs/
+config_local.py
+config_local.R
+__pycache__/
+*.log
+Rplots.pdf
+*.out
