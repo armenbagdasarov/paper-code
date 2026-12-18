@@ -69,7 +69,7 @@ def main():
 
     ax = axes[1]
     clear = W[W.peak_clear]
-    ax.axhspan(4, 6, color="#3B6FB6", alpha=0.07, lw=0, zorder=0)
+    ax.axhspan(4, 8, color="#3B6FB6", alpha=0.07, lw=0, zorder=0)
     ax.axhspan(8, 12, color="#E9A23B", alpha=0.08, lw=0, zorder=0)
     for i, a in enumerate(AGES):
         for c, off, alpha in (("nonsocial", -0.17, 0.35), ("social", 0.17, 0.75)):
@@ -82,7 +82,7 @@ def main():
             ax.plot([i + off - 0.08, i + off + 0.08], [np.median(v)] * 2, color="black", lw=1.1)
     ax.set_xticks(range(3)); ax.set_xticklabels([AGE_SHORT[a] for a in AGES])
     ax.set_ylim(3.6, 12.4); ax.set_ylabel("Dominant peak frequency (Hz)")
-    ax.text(2.55, 5, "adult\ntheta", fontsize=6, color="#3B6FB6", va="center", ha="left")
+    ax.text(2.55, 6, "adult\ntheta", fontsize=6, color="#3B6FB6", va="center", ha="left")
     ax.text(2.55, 10, "adult\nalpha", fontsize=6, color="#B5791A", va="center", ha="left")
     ax.set_xlim(-0.5, 2.95)
     ax.set_title("Dominant peak frequency", loc="left", pad=3)
